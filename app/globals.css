@@ -10,7 +10,7 @@
      R G B triplets (no commas) so Tailwind's <alpha-value> opacity
      modifiers work, e.g. bg-cardBg/50. */
   :root {
-    --color-background: 255 255 255;
+    --color-background:;
     --color-secondary-bg: 241 245 249;
     --color-card-bg: 255 255 255;
     --color-border: 226 232 240;
@@ -26,7 +26,7 @@
 
   .dark {
     /* Unchanged from the original dark-only palette. */
-    --color-background: 9 9 11;
+    --color-background:;
     --color-secondary-bg: 17 24 39;
     --color-card-bg: 22 27 34;
     --color-border: 38 47 61;
